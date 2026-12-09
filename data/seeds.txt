@@ -3,17 +3,17 @@
 # count=140
 
 # --- ACS Synthetic Biology (14) ---
-10.1021/acssynbio.2c00130  # 2022 | Synthetic Biology Toolbox, Including a Single-Plasmid CRISPR-Cas9 System to Biologically Engineer the Electrogenic, Metal-Resistant Bacterium <i>Cupriavidus metallidurans</i> CH34.
-10.1021/acssynbio.2c00175  # 2022 | ACtivE: Assembly and CRISPR-Targeted <i>in Vivo</i> Editing for Yeast Genome Engineering Using Minimum Reagents and Time.
+10.1021/acssynbio.2c00130  # 2022 | Synthetic Biology Toolbox, Including a Single-Plasmid CRISPR-Cas9 System to Biologically Engineer the Electrogenic, Metal-Resistant Bacterium Cupriavidus metallidurans CH34.
+10.1021/acssynbio.2c00175  # 2022 | ACtivE: Assembly and CRISPR-Targeted in Vivo Editing for Yeast Genome Engineering Using Minimum Reagents and Time.
 10.1021/acssynbio.2c00260  # 2022 | Synonymous Codons and Hydrophobicity Optimization of Post-translational Signal Peptide PelB Increase Phage Display Efficiency of DARPins.
 10.1021/acssynbio.3c00151  # 2023 | Investigating and Modeling the Factors That Affect Genetic Circuit Performance.
-10.1021/acssynbio.3c00299  # 2023 | A Rapid Antibody Enhancement Platform in <i>Saccharomyces cerevisiae</i> Using an Improved, Diversifying CRISPR Base Editor.
-10.1021/acssynbio.4c00650  # 2024 | Biosynthesis of Antimicrobial Ornithine-Containing Lacticin 481 Analogues by Use of a Combinatorial Biosynthetic Pathway in &lt;i&gt;Escherichia coli&lt;/i&gt;.
+10.1021/acssynbio.3c00299  # 2023 | A Rapid Antibody Enhancement Platform in Saccharomyces cerevisiae Using an Improved, Diversifying CRISPR Base Editor.
+10.1021/acssynbio.4c00650  # 2024 | Biosynthesis of Antimicrobial Ornithine-Containing Lacticin 481 Analogues by Use of a Combinatorial Biosynthetic Pathway in Escherichia coli.
 10.1021/acssynbio.4c00225  # 2024 | A Biomolecular Circuit for Automatic Gene Regulation in Mammalian Cells with CRISPR Technology.
 10.1021/acssynbio.5c00601  # 2025 | Construction and Diversification of Natural Product Biosynthetic Gene Clusters at High Efficiency and Accuracy.
 10.1021/acssynbio.6c00274  # 2026 | Tandem-sgRNA Provides an Effective Reverse Genetic Approach for Suppression of Streptomyces Biosynthetic Gene Clusters and Secondary Metabolism.
 10.1021/acssynbio.6c00123  # 2026 | Quantitative Measurement of Synthetic Repression Curves Reveals Design Challenges for Genetic Circuit Engineering under Growth Arrest.
-10.1021/acssynbio.2c00409  # 2022 | Control of λ Lysogenic <i>Escherichia coli</i> Cells by Synthetic λ Phage Carrying <i>cI</i><sup><i>antisense</i></sup>.
+10.1021/acssynbio.2c00409  # 2022 | Control of λ Lysogenic Escherichia coli Cells by Synthetic λ Phage Carrying cIantisense.
 10.1021/acssynbio.4c00265  # 2024 | CRISPR Diagnostics for Quantification and Rapid Diagnosis of Myotonic Dystrophy Type 1 Repeat Expansion Disorders.
 10.1021/acssynbio.4c00542  # 2024 | Balanced Training Sets Improve Deep Learning-Based Prediction of CRISPR sgRNA Activity.
 10.1021/acssynbio.5c00864  # 2026 | Machine-Learning-Assisted Pathway Optimization in Large Combinatorial Design Spaces: A p-Coumaric Acid Case Study.
@@ -73,10 +73,10 @@
 10.1128/mbio.02995-22  # 2022 | Rotavirus NSP1 Subverts the Antiviral Oligoadenylate Synthetase-RNase L Pathway by Inducing RNase L Degradation.
 10.1128/mbio.02322-24  # 2024 | The ribosome-associated quality control pathway supports survival in the absence of non-stop ribosome rescue factors.
 10.1128/mbio.02864-25  # 2025 | Cryo-EM structure of the QseG-QseE complex reveals an accessory protein-driven two-component system activation mechanism.
-10.1128/mbio.02944-25  # 2025 | TetR- and LysR-type transcriptional regulators mediate multilayered control of T3SS1 by &lt;i&gt;Vibrio parahaemolyticus&lt;/i&gt; quorum sensing.
+10.1128/mbio.02944-25  # 2025 | TetR- and LysR-type transcriptional regulators mediate multilayered control of T3SS1 by Vibrio parahaemolyticus quorum sensing.
 10.1128/mbio.02341-25  # 2025 | A synthetic gut microbiota provides an understanding of the maintenance and functional impact of phage.
 10.1128/mbio.01418-25  # 2025 | mGem: Immune recognition and clearance of bacteriophages-implications for phage therapy.
-10.1128/mbio.02302-26  # 2026 | The cell wall integrity pathway kinase Mpk1 regulates extracellular vesicle production and apoptotic-like vesicle release in &lt;i&gt;Cryptococcus neoformans&lt;/i&gt;.
+10.1128/mbio.02302-26  # 2026 | The cell wall integrity pathway kinase Mpk1 regulates extracellular vesicle production and apoptotic-like vesicle release in Cryptococcus neoformans.
 10.1128/mbio.03087-22  # 2022 | Structures of Fission Yeast Inositol Pyrophosphate Kinase Asp1 in Ligand-Free, Substrate-Bound, and Product-Bound States.
 10.1128/mbio.02835-22  # 2022 | Genomic Insights into the Increased Occurrence of Campylobacteriosis Caused by Antimicrobial-Resistant Campylobacter coli.
 10.1128/mbio.02422-22  # 2022 | Metabolic Promiscuity of an Orphan Small Alarmone Hydrolase Facilitates Bacterial Environmental Adaptation.
@@ -85,7 +85,7 @@
 # --- Microbiome (14) ---
 10.1186/s40168-022-01437-2  # 2022 | Mapping the early life gut microbiome in neonates with critical congenital heart disease: multiomics insights and implications for host metabolic and immunological health.
 10.1186/s40168-022-01442-5  # 2022 | Evaluating the ecological hypothesis: early life salivary microbiome assembly predicts dental caries in a longitudinal case-control study.
-10.1186/s40168-022-01435-4  # 2022 | Alterations of oral microbiota and impact on the gut microbiome in type 1 diabetes mellitus revealed by integrated multi-omic analyses.
+10.1186/s40168-022-01435-4  # 2022 | Alterations of oral microbiota and impact on the gut microbiome in type 1 diabetes mellitus revealed by integrated multi-omic analyses.
 10.1186/s40168-022-01399-5  # 2022 | Guts within guts: the microbiome of the intestinal helminth parasite Ascaris suum is derived but distinct from its host.
 10.1186/s40168-022-01439-0  # 2022 | Stochastic variational variable selection for high-dimensional microbiome data.
 10.1186/s40168-022-01383-z  # 2022 | Multi-genome metabolic modeling predicts functional inter-dependencies in the Arabidopsis root microbiome.
@@ -103,7 +103,7 @@
 10.1093/nar/gkac887  # 2022 | CRISPR/Cas9-induced structural variations expand in T lymphocytes in vivo.
 10.1093/nar/gkab1131  # 2022 | CRISPRroots: on- and off-target assessment of RNA-seq data in CRISPR-Cas9 edited cells.
 10.1093/nar/gkac587  # 2022 | Highly efficient CRISPR-mediated large DNA docking and multiplexed prime editing using a single baculovirus.
-10.1093/nar/gkac567  # 2022 | Large-scale genome editing based on high-capacity adenovectors and CRISPR-Cas9 nucleases rescues full-length dystrophin synthesis in DMD muscle cells.
+10.1093/nar/gkac567  # 2022 | Large-scale genome editing based on high-capacity adenovectors and CRISPR-Cas9 nucleases rescues full-length dystrophin synthesis in DMD muscle cells.
 10.1093/nar/gkab1019  # 2022 | GMrepo v2: a curated human gut microbiome database with special focus on disease markers and cross-dataset comparison.
 10.1093/nar/gkad425  # 2023 | CRISPRimmunity: an interactive web server for CRISPR-associated Important Molecular events and Modulators Used in geNome edIting Tool identifYing.
 10.1093/nar/gkad498  # 2023 | Global transmission of broad-host-range plasmids derived from the human gut microbiome.
@@ -132,7 +132,7 @@
 
 # --- Nature Communications (14) ---
 10.1038/s41467-022-32805-z  # 2022 | A compendium of 32,277 metagenome-assembled genomes and over 80 million genes from the early-life human gut microbiome.
-10.1038/s41467-022-29161-3  # 2022 | Structure and function of the soil microbiome underlying N<sub>2</sub>O emissions from global wetlands.
+10.1038/s41467-022-29161-3  # 2022 | Structure and function of the soil microbiome underlying N2O emissions from global wetlands.
 10.1038/s41467-022-28402-9  # 2022 | The microbiome of the buffalo digestive tract.
 10.1038/s41467-022-34862-w  # 2022 | Impact of international travel and diarrhea on gut microbiome and resistome dynamics.
 10.1038/s41467-022-33395-6  # 2022 | Gut microbiome dysbiosis in antibiotic-treated COVID-19 patients is associated with microbial translocation and bacteremia.
