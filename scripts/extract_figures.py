@@ -51,41 +51,80 @@ def save_state(state: dict[str, Any]) -> None:
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def _browser_headers() -> dict[str, str]:
+    return {
+        "User-Agent": (
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        ),
+        "Accept": "application/pdf,*/*;q=0.8",
+    }
+
+
+def resolve_pdf_urls(row: dict[str, Any]) -> list[str]:
+    """Prefer publisher / Unpaywall PDFs; Europe PMC render links often 403."""
+    urls: list[str] = []
+    doi = row.get("doi")
+    if doi and "nature.com" in (row.get("paper_url") or "") or (
+        doi and str(doi).startswith("10.1038/")
+    ):
+        # Nature family OA PDF pattern when available.
+        slug = str(doi).split("/", 1)[-1]
+        urls.append(f"https://www.nature.com/articles/{slug}.pdf")
+    if doi:
+        try:
+            r = requests.get(
+                f"https://api.unpaywall.org/v2/{doi}",
+                params={"email": "rogerlzd@sjtu.edu.cn"},
+                timeout=40,
+            )
+            if r.status_code == 200:
+                data = r.json()
+                locs = []
+                if data.get("best_oa_location"):
+                    locs.append(data["best_oa_location"])
+                locs.extend(data.get("oa_locations") or [])
+                for loc in locs:
+                    pdf = loc.get("url_for_pdf")
+                    if pdf:
+                        urls.append(pdf)
+        except Exception:
+            pass
+    if row.get("pdf_url"):
+        urls.append(row["pdf_url"])
+    # de-dupe preserve order
+    seen: set[str] = set()
+    out = []
+    for u in urls:
+        if u and u not in seen:
+            seen.add(u)
+            out.append(u)
+    return out
+
+
 def download_pdf(row: dict[str, Any], dest: Path) -> Path | None:
     if dest.exists() and dest.stat().st_size > 10_000:
         return dest
-    url = row.get("pdf_url")
-    if not url:
-        return None
-    headers = {
-        "User-Agent": "micro-bio-gallery/0.1 (OA educational index; contact via GitHub issues)"
-    }
-    try:
-        with requests.get(url, headers=headers, timeout=90, stream=True, allow_redirects=True) as r:
-            ctype = (r.headers.get("content-type") or "").lower()
-            if r.status_code != 200:
-                return None
-            # Some PMC links return HTML viewers; skip non-PDF payloads.
-            if "pdf" not in ctype and not url.endswith(".pdf"):
-                # Still try if body starts with %PDF
+    headers = _browser_headers()
+    for url in resolve_pdf_urls(row):
+        try:
+            with requests.get(url, headers=headers, timeout=90, stream=True, allow_redirects=True) as r:
+                if r.status_code != 200:
+                    continue
                 first = next(r.iter_content(16), b"")
                 if not first.startswith(b"%PDF"):
-                    return None
+                    continue
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 with dest.open("wb") as f:
                     f.write(first)
                     for chunk in r.iter_content(1 << 15):
                         if chunk:
                             f.write(chunk)
-                return dest if dest.stat().st_size > 10_000 else None
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            with dest.open("wb") as f:
-                for chunk in r.iter_content(1 << 15):
-                    if chunk:
-                        f.write(chunk)
-        return dest if dest.exists() and dest.stat().st_size > 10_000 else None
-    except Exception:
-        return None
+                if dest.exists() and dest.stat().st_size > 10_000:
+                    return dest
+        except Exception:
+            continue
+    return None
 
 
 def crop_figure1(pdf_path: Path, out_png: Path) -> dict[str, Any] | None:

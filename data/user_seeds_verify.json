@@ -1,0 +1,101 @@
+[
+  {
+    "doi": "10.1038/s41579-024-01141-y",
+    "exists": true,
+    "title": "Microbial secondary metabolites: advancements to accelerate discovery towards application",
+    "year": 2025,
+    "journal": "Nature Reviews Microbiology",
+    "pmcid": null,
+    "license": null,
+    "is_oa": false,
+    "error": null
+  },
+  {
+    "doi": "10.1038/nrmicro3496",
+    "exists": true,
+    "title": "Discovery of microbial natural products by activation of silent biosynthetic gene clusters",
+    "year": 2015,
+    "journal": "Nature Reviews Microbiology",
+    "pmcid": null,
+    "license": null,
+    "is_oa": false,
+    "error": null
+  },
+  {
+    "doi": "10.1038/s41467-021-24133-5",
+    "exists": true,
+    "title": "Mining and unearthing hidden biosynthetic potential",
+    "year": 2021,
+    "journal": "Nature Communications",
+    "pmcid": "PMC8222398",
+    "license": "cc by",
+    "is_oa": true,
+    "error": null
+  },
+  {
+    "doi": "10.1002/anie.202206106",
+    "exists": true,
+    "title": "Genome Mining Enabled by Biosynthetic Characterization Uncovers a Class of Benzoxazolinate‐Containing Natural Products in Diverse Bacteria",
+    "year": 2022,
+    "journal": "Angewandte Chemie International Edition",
+    "pmcid": "PMC10098953",
+    "license": "cc by",
+    "is_oa": true,
+    "error": null
+  },
+  {
+    "doi": "10.1038/s41596-022-00747-x",
+    "exists": true,
+    "title": "Metagenome-assembled genome extraction and analysis from microbiomes using KBase",
+    "year": 2023,
+    "journal": "Nature Protocols",
+    "pmcid": null,
+    "license": null,
+    "is_oa": false,
+    "error": null
+  },
+  {
+    "doi": "10.1038/s41467-021-23821-6",
+    "exists": true,
+    "title": "Benchmarking microbiome transformations favors experimental quantitative approaches to address compositionality and sampling depth biases",
+    "year": 2021,
+    "journal": "Nature Communications",
+    "pmcid": "PMC8196019",
+    "license": "cc by",
+    "is_oa": true,
+    "error": null
+  },
+  {
+    "doi": "10.1128/msystems.00846-21",
+    "exists": true,
+    "title": "Hidden Treasures: Microbial Natural Product Biosynthesis off the Beaten Path",
+    "year": 2021,
+    "journal": "mSystems",
+    "pmcid": "PMC12338139",
+    "license": "cc by",
+    "is_oa": true,
+    "error": null
+  },
+  {
+    "doi": "10.1038/nmicrobiol2016255",
+    "exists": false,
+    "title": null,
+    "year": null,
+    "journal": null,
+    "pmcid": null,
+    "license": null,
+    "is_oa": false,
+    "error": "crossref 404"
+  },
+  {
+    "doi": "10.1038/nmicrobiol2016102",
+    "exists": false,
+    "title": null,
+    "year": null,
+    "journal": null,
+    "pmcid": null,
+    "license": null,
+    "is_oa": false,
+    "error": "crossref 404"
+  }
+]

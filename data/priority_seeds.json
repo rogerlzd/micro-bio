@@ -1,0 +1,102 @@
+[
+  {
+    "doi": "10.1038/s41579-024-01141-y",
+    "title": "Microbial secondary metabolites: advancements to accelerate discovery towards application",
+    "journal": "Nature Reviews Microbiology",
+    "year": 2025,
+    "group": "BGC/natural-products",
+    "priority": 1,
+    "oa": false,
+    "note": "最高优先级学习参考；非OA，不入公开画廊裁图"
+  },
+  {
+    "doi": "10.1038/nrmicro3496",
+    "title": "Discovery of microbial natural products by activation of silent biosynthetic gene clusters",
+    "journal": "Nature Reviews Microbiology",
+    "year": 2015,
+    "group": "BGC/natural-products",
+    "priority": 1,
+    "oa": false,
+    "note": "沉默BGC激活；非OA"
+  },
+  {
+    "doi": "10.1038/s41467-021-24133-5",
+    "title": "Mining and unearthing hidden biosynthetic potential",
+    "journal": "Nature Communications",
+    "year": 2021,
+    "group": "BGC/natural-products",
+    "priority": 1,
+    "oa": true,
+    "pmcid": "PMC8222398",
+    "license": "cc by",
+    "note": "可公开裁图"
+  },
+  {
+    "doi": "10.1002/anie.202206106",
+    "title": "Genome Mining Enabled by Biosynthetic Characterization Uncovers a Class of Benzoxazolinate-Containing Natural Products in Diverse Bacteria",
+    "journal": "Angewandte Chemie International Edition",
+    "year": 2022,
+    "group": "BGC/natural-products",
+    "priority": 1,
+    "oa": true,
+    "pmcid": "PMC10098953",
+    "license": "cc by",
+    "note": "可公开裁图"
+  },
+  {
+    "doi": "10.1038/s41596-022-00747-x",
+    "title": "Metagenome-assembled genome extraction and analysis from microbiomes using KBase",
+    "journal": "Nature Protocols",
+    "year": 2023,
+    "group": "MAG/bioinformatics",
+    "priority": 1,
+    "oa": false,
+    "note": "MAG流程图学习参考；非OA"
+  },
+  {
+    "doi": "10.1038/s41467-021-23821-6",
+    "title": "Benchmarking microbiome transformations favors experimental quantitative approaches to address compositionality and sampling depth biases",
+    "journal": "Nature Communications",
+    "year": 2021,
+    "group": "MAG/bioinformatics",
+    "priority": 1,
+    "oa": true,
+    "pmcid": "PMC8196019",
+    "license": "cc by",
+    "note": "可公开裁图"
+  },
+  {
+    "doi": "10.1128/msystems.00846-21",
+    "title": "Hidden Treasures: Microbial Natural Product Biosynthesis off the Beaten Path",
+    "journal": "mSystems",
+    "year": 2021,
+    "group": "MAG/bioinformatics",
+    "priority": 1,
+    "oa": true,
+    "pmcid": "PMC12338139",
+    "license": "cc by",
+    "note": "可公开裁图"
+  },
+  {
+    "doi": "10.1038/nmicrobiol.2016.255",
+    "title": "The interactive microbial ocean",
+    "journal": "Nature Microbiology",
+    "year": 2016,
+    "group": "marine-ecology",
+    "priority": 1,
+    "oa": false,
+    "doi_fix": "User wrote 10.1038/nmicrobiol2016255; correct DOI inserts dots: nmicrobiol.2016.255",
+    "note": "海洋微生物互作总览；非OA"
+  },
+  {
+    "doi": "10.1038/nmicrobiol.2016.102",
+    "title": "Marine microbiology: Community clean up",
+    "journal": "Nature Microbiology",
+    "year": 2016,
+    "group": "marine-ecology",
+    "priority": 1,
+    "oa": false,
+    "doi_fix": "User wrote 10.1038/nmicrobiol2016102; correct DOI inserts dots: nmicrobiol.2016.102",
+    "note": "海洋环境微生物研究设计；非OA"
+  }
+]

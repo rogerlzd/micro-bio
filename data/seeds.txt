@@ -1,3 +1,17 @@
+# === USER PRIORITY SEEDS
+# 用户补充：按主图表现力与课题相关性优先（BGC / MAG / 海洋微生物）
+# 非OA条目仅作制图学习参考，不进入公开画廊裁图。
+
+10.1038/s41579-024-01141-y  # 2025 | [non-OA-study-only] [BGC/natural-products] Microbial secondary metabolites: advancements to accelerate discovery towards application
+10.1038/nrmicro3496  # 2015 | [non-OA-study-only] [BGC/natural-products] Discovery of microbial natural products by activation of silent biosynthetic gene clusters
+10.1038/s41467-021-24133-5  # 2021 | [OA] [BGC/natural-products] Mining and unearthing hidden biosynthetic potential
+10.1002/anie.202206106  # 2022 | [OA] [BGC/natural-products] Genome Mining Enabled by Biosynthetic Characterization Uncovers a Class of Benzoxazolinate-Containing Natural Products in Diverse Bacteria
+10.1038/s41596-022-00747-x  # 2023 | [non-OA-study-only] [MAG/bioinformatics] Metagenome-assembled genome extraction and analysis from microbiomes using KBase
+10.1038/s41467-021-23821-6  # 2021 | [OA] [MAG/bioinformatics] Benchmarking microbiome transformations favors experimental quantitative approaches to address compositionality and sampling depth biases
+10.1128/msystems.00846-21  # 2021 | [OA] [MAG/bioinformatics] Hidden Treasures: Microbial Natural Product Biosynthesis off the Beaten Path
+10.1038/nmicrobiol.2016.255  # 2016 | [non-OA-study-only] [marine-ecology] The interactive microbial ocean
+10.1038/nmicrobiol.2016.102  # 2016 | [non-OA-study-only] [marine-ecology] Marine microbiology: Community clean up
+
 # micro-bio seed DOIs — auto-proposed from OA pool for Figure 1 QA calibration
 # Review/edit freely. One DOI per line. Lines starting with # are comments.
 # count=140
