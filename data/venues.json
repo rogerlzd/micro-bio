@@ -1,0 +1,136 @@
+{
+  "project": "micro-bio",
+  "phase1_target": 1000,
+  "years": [2022, 2023, 2024, 2025, 2026],
+  "oa_only": true,
+  "domains": ["microbiology", "synthetic-biology", "bioinformatics"],
+  "venues": [
+    {
+      "id": "natcommun",
+      "name": "Nature Communications",
+      "issn": "2041-1723",
+      "europepmc_journal": "JOURNAL:\"Nat Commun\"",
+      "topic_filter": "(microbiol* OR microbiome OR bacteria OR archaea OR \"synthetic biology\" OR bioinformatic* OR metagenom* OR CRISPR OR \"systems biology\")",
+      "priority": 1
+    },
+    {
+      "id": "natmicrobiol",
+      "name": "Nature Microbiology",
+      "issn": "2058-5276",
+      "europepmc_journal": "JOURNAL:\"Nat Microbiol\"",
+      "topic_filter": "",
+      "priority": 1
+    },
+    {
+      "id": "microbiome",
+      "name": "Microbiome",
+      "issn": "2049-2618",
+      "europepmc_journal": "JOURNAL:\"Microbiome\"",
+      "topic_filter": "",
+      "priority": 1
+    },
+    {
+      "id": "mbio",
+      "name": "mBio",
+      "issn": "2150-7511",
+      "europepmc_journal": "JOURNAL:\"mBio\"",
+      "topic_filter": "",
+      "priority": 1
+    },
+    {
+      "id": "ismej",
+      "name": "ISME Journal",
+      "issn": "1751-7362",
+      "europepmc_journal": "JOURNAL:\"ISME J\"",
+      "topic_filter": "",
+      "priority": 1
+    },
+    {
+      "id": "natbiotech",
+      "name": "Nature Biotechnology",
+      "issn": "1546-1696",
+      "europepmc_journal": "JOURNAL:\"Nat Biotechnol\"",
+      "topic_filter": "(microbiol* OR microbiome OR \"synthetic biology\" OR bioinformatic* OR CRISPR OR genome OR metabolic)",
+      "priority": 2
+    },
+    {
+      "id": "nar",
+      "name": "Nucleic Acids Research",
+      "issn": "1362-4962",
+      "europepmc_journal": "JOURNAL:\"Nucleic Acids Res\"",
+      "topic_filter": "(microbiol* OR microbiome OR \"synthetic biology\" OR metagenom* OR CRISPR OR genome OR database OR pipeline)",
+      "priority": 2
+    },
+    {
+      "id": "bioinformatics",
+      "name": "Bioinformatics",
+      "issn": "1367-4811",
+      "europepmc_journal": "JOURNAL:\"Bioinformatics\"",
+      "topic_filter": "(microbiol* OR microbiome OR metagenom* OR genome OR \"synthetic biology\" OR assembly OR annotation)",
+      "priority": 2
+    },
+    {
+      "id": "genomebiol",
+      "name": "Genome Biology",
+      "issn": "1474-760X",
+      "europepmc_journal": "JOURNAL:\"Genome Biol\"",
+      "topic_filter": "(microbiol* OR microbiome OR metagenom* OR bacteria OR archaea OR \"synthetic biology\")",
+      "priority": 2
+    },
+    {
+      "id": "acssynbio",
+      "name": "ACS Synthetic Biology",
+      "issn": "2161-5063",
+      "europepmc_journal": "JOURNAL:\"ACS Synth Biol\"",
+      "topic_filter": "",
+      "priority": 2
+    }
+  ],
+  "patterns": [
+    {
+      "id": "mechanism",
+      "label": "Mechanism",
+      "zh": "机制示意",
+      "cue": "核心生物学机制的视觉隐喻或面板示意"
+    },
+    {
+      "id": "pathway",
+      "label": "Pathway",
+      "zh": "通路 / 代谢网络",
+      "cue": "代谢、信号或基因调控通路图"
+    },
+    {
+      "id": "workflow",
+      "label": "Workflow",
+      "zh": "实验 / 分析流程",
+      "cue": "湿实验或生物信息学端到端流程"
+    },
+    {
+      "id": "framework",
+      "label": "Framework",
+      "zh": "系统 / 平台框架",
+      "cue": "合成生物学线路、平台或系统模块总览"
+    },
+    {
+      "id": "taxonomy",
+      "label": "Taxonomy",
+      "zh": "分类 / 全景",
+      "cue": "物种、功能或数据资源分类全景"
+    },
+    {
+      "id": "graphical-abstract",
+      "label": "Graphical abstract",
+      "zh": "图形摘要",
+      "cue": "期刊图形摘要式主视觉"
+    }
+  ],
+  "reject_classes": [
+    "default_matplotlib_chart",
+    "volcano_plot",
+    "plain_heatmap",
+    "gel_blot_only",
+    "unlabeled_micrograph_wall",
+    "table_page",
+    "software_screenshot"
+  ]
+}

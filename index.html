@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>micro-bio · OA 微生物 / 合成生物学 / 生物信息主图画廊</title>
+  <meta name="description" content="Open-access Figure 1 / graphical abstract gallery for microbiology, synthetic biology, and bioinformatics." />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="kicker">OA only · Phase 1 target 1000</div>
+      <h1>micro-bio</h1>
+      <p class="lede">
+        微生物学、合成生物学与生物信息学的开放获取主图灵感画廊。
+        流程模仿 Top-Conf Figure Gallery：候选池 → 裁图 → 筛选 → 人工复核 → 检索增强出图。
+      </p>
+      <div class="stats">
+        <div class="stat">当前展示 <strong id="count">0</strong> 张</div>
+        <div class="stat">期刊 10 · 年份 2022–2026</div>
+        <div class="stat">含 Nature Communications</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <input id="q" type="search" placeholder="搜索标题 / 作者 / DOI" />
+      <select id="venue"></select>
+      <select id="year"></select>
+      <select id="pattern"></select>
+    </section>
+
+    <div id="empty" class="empty">
+      画廊数据尚未装配。先运行
+      <code>python scripts/build_pool.py</code>
+      与
+      <code>python scripts/extract_figures.py --limit 50</code>，
+      再
+      <code>python scripts/assemble_gallery.py</code>。
+      你也可以先提供种子 DOI 列表，见 <code>docs/HELP_NEEDED.md</code>。
+    </div>
+    <div id="grid" class="grid"></div>
+  </main>
+  <script src="assets/figures.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

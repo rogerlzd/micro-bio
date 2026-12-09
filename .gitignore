@@ -1,0 +1,23 @@
+# Local pipeline artifacts (do not commit)
+.pdfs/
+.crops/
+.cache/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.log
+
+# Intermediate blobs
+data/pool/raw/
+data/tmp/
+_local/
+images/*/raw/
+images/*/work/
+
+# Large model assets (generated later)
+forge/data/*.bin
+forge/data/text_emb.bin
+forge/data/image_emb.bin

@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-10T04:24:23+0800",
+  "oa_only": true,
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "venue_count": 10,
+  "paper_count": 1000,
+  "by_venue": {
+    "natcommun": 100,
+    "natmicrobiol": 100,
+    "microbiome": 100,
+    "mbio": 100,
+    "ismej": 100,
+    "natbiotech": 100,
+    "nar": 100,
+    "bioinformatics": 100,
+    "genomebiol": 100,
+    "acssynbio": 100
+  }
+}
