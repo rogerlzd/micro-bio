@@ -1,0 +1,1336 @@
+{
+  "done": {
+    "10.1038/s41467-021-24133-5": {
+      "crop_path": ".crops/priority/natcommun-bgc-mining.png"
+    },
+    "10.1038/s41467-021-23821-6": {
+      "crop_path": ".crops/priority/natcommun-microbiome-benchmark.png"
+    },
+    "10.1021/acssynbio.3c00151": {
+      "crop_path": ".crops/seeds/seed-10_1021_acssynbio_3c00151.png",
+      "page": 2,
+      "caption": "Figure 1: DBTS workﬂows in synthetic biology. a Most common workﬂow, where testing is done only\nin OLC and there is no feedback to alter design. b Proposed workﬂow in which the Test step includes\ndiﬀerent conditions that may aﬀect the outco",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1021/acssynbio.4c00225": {
+      "crop_path": ".crops/seeds/seed-10_1021_acssynbio_4c00225.png",
+      "page": 4,
+      "caption": "Figure 1 – The Antithetic Integral Controller and Robust Perfect Adaptation. A) The Antithetic Integral \nController is a negative feedback loop (Closed Loop) where a constitutively expressed activator species X \ndrives the expression of a s",
+      "width": 1350,
+      "height": 705,
+      "method": "caption-anchor"
+    },
+    "10.1021/acssynbio.5c00601": {
+      "crop_path": ".crops/seeds/seed-10_1021_acssynbio_5c00601.png",
+      "page": 4,
+      "caption": "Figure 1. Efficient and precise de novo assembly of the actinorhodin biosynthetic gene cluster. (A) Illustration depicting the fragmentation and\ndomestication of a 23 kb act gene cluster into 12 segments, each with a unique 4-bp overhang. (",
+      "width": 1339,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1021/acssynbio.6c00123": {
+      "crop_path": ".crops/seeds/seed-10_1021_acssynbio_6c00123.png",
+      "page": 1,
+      "caption": "largest-embedded-image",
+      "width": 2048,
+      "height": 819,
+      "method": "largest-image"
+    },
+    "10.1093/bioinformatics/btac655": {
+      "crop_path": ".crops/seeds/seed-10_1093_bioinformatics_btac655.png",
+      "page": 4,
+      "caption": "functions (Figure 1), including both gene families and higher-level functions. The key input \n101",
+      "width": 1350,
+      "height": 553,
+      "method": "caption-anchor"
+    },
+    "10.1093/bioinformatics/btad110": {
+      "crop_path": ".crops/seeds/seed-10_1093_bioinformatics_btad110.png",
+      "page": 5,
+      "caption": "Figure 1: Annotation and modelling performance on three genomes. A. Number of modelSEED reactions \nassigned by each tool on each genome. B. Heatmap showing number of gap filled reactions required for \ngrowth on glucose minimal media per pat",
+      "width": 1350,
+      "height": 668,
+      "method": "caption-anchor"
+    },
+    "10.1093/bioinformatics/btae733": {
+      "crop_path": ".crops/seeds/seed-10_1093_bioinformatics_btae733.png",
+      "page": 4,
+      "caption": "119 \nFigure 1. Detection of a CDR in the T2T-CHM13 chromosome 8 centromere with CDR-Finder. \n120 \nCDR-Finder generates a plot with the annotation of the region (top), mean CpG methylation frequency \n121 \n(middle), and the corresponding read",
+      "width": 1350,
+      "height": 496,
+      "method": "caption-anchor"
+    },
+    "10.1093/bioinformatics/btag750": {
+      "crop_path": ".crops/seeds/seed-10_1093_bioinformatics_btag750.png",
+      "page": 5,
+      "caption": "Figure 1: Conceptual causal diagram for the microbiome study of acute myeloid leukemia (AML) patients.",
+      "width": 1350,
+      "height": 824,
+      "method": "caption-anchor"
+    },
+    "10.1093/bioinformatics/btag407": {
+      "crop_path": ".crops/seeds/seed-10_1093_bioinformatics_btag407.png",
+      "page": 4,
+      "caption": "Figure 1. needLR workflow. needLR integrates a query VCF, a population control VCF (500 1kGP-LRSC samples \nby default), and a reference genome. The algorithm performs quality filtering, merging, ancestry-aware allele \nfrequency estimation, ",
+      "width": 1350,
+      "height": 413,
+      "method": "caption-anchor"
+    },
+    "10.1186/s13059-022-02643-9": {
+      "crop_path": ".crops/seeds/seed-10_1186_s13059_022_02643_9.png",
+      "page": 5,
+      "caption": "Accordingly, bacterial proteins interacting with human secreted and surface proteins would be expected to \n193 \ncontain signatures of surface localization or extracellular secretion. Indeed, we find that 12.2% of the \n194 \ndisease-associate",
+      "width": 1350,
+      "height": 785,
+      "method": "largest-image"
+    },
+    "10.1186/s13059-023-02902-3": {
+      "crop_path": ".crops/seeds/seed-10_1186_s13059_023_02902_3.png",
+      "page": 3,
+      "caption": "As depicted in Figure 1, we propose to construct a local mediation model for the subcomposition on each internal node\nof the phylogenetic tree. Suppose there are J internal nodes on the tree and data contain a random sample of n subjects\nfr",
+      "width": 1350,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1186/s13059-024-03389-2": {
+      "crop_path": ".crops/seeds/seed-10_1186_s13059_024_03389_2.png",
+      "page": 5,
+      "caption": "To characterize the nasal microbiome of healthy young adults, we performed deep \n17 \nshotgun metagenomic sequencing on 1,593 anterior nares samples from the 4D-SZ cohort \n18 \n(C. Chen et al., 2021; Jie et al., 2021a; 2021b; X. Liu et al., 2",
+      "width": 1350,
+      "height": 860,
+      "method": "largest-image"
+    },
+    "10.1186/s13059-024-03390-9": {
+      "crop_path": ".crops/seeds/seed-10_1186_s13059_024_03390_9.png",
+      "page": 4,
+      "caption": "Figure 1: Signal implantation, but not parametric simulations, can reproduce key characteristics of\nmetagenomic data and realistic disease effects\na) Principal coordinate projections on log-Euclidean distances for real samples (from Zeevi e",
+      "width": 1310,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1186/s13059-024-03312-9": {
+      "crop_path": ".crops/seeds/seed-10_1186_s13059_024_03312_9.png",
+      "page": 4,
+      "caption": "Figure 1: Schematic overview of the RIBAP pipeline. The only mandatory input are genomes in FASTA \nformat that can be provided directly or via a CSV file of the paths. Reference annotations in GenBank format \n(gbk) can be provided as option",
+      "width": 1350,
+      "height": 1004,
+      "method": "caption-anchor"
+    },
+    "10.1186/s13059-025-03769-2": {
+      "crop_path": ".crops/seeds/seed-10_1186_s13059_025_03769_2.png",
+      "page": 4,
+      "caption": "Figure 1 shows a simplified overview of microbetag’s on-the-fly annotation approach. Through the",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41396-022-01305-9": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41396_022_01305_9.png",
+      "page": 5,
+      "caption": "Fig. 3\nClusters of orthologous group (COG) pathways across Chlamydiae indicate that sponge-associated chlamydiae have similar\nmetabolic proﬁles to other members of their respective families. Bars are coloured according to COG category and s",
+      "width": 1309,
+      "height": 872,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41396-022-01295-8": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41396_022_01295_8.png",
+      "page": 5,
+      "caption": "Fig. 1\nNormalized proteomics is an accurate and sensitive predictor for feed efﬁciency states. A Heatmap showing the highly conserved\nstructure of the rumen metaproteome across the 12 individual animals. Columns represent the samples, and r",
+      "width": 1309,
+      "height": 789,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41396-022-01297-6": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41396_022_01297_6.png",
+      "page": 3,
+      "caption": "Fig. 1\nIBM1 dysfunction reshapes Arabidopsis root microbiome. A The hierarchical clustering of the weighted UniFrac distances between\nsamples highlights the importance of compartment and genotype to microbiome. B The PCoA analysis of all AS",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41396-022-01290-z": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41396_022_01290_z.png",
+      "page": 5,
+      "caption": "Fig. 2\nContrasting disease outcomes of tomato individuals under pathogen pressure. A Frequency distribution of bacterial wilt incidence\nof tomato, based on a meta-analysis. Tomato plant individuals were exposed to treatment with the pathoge",
+      "width": 1309,
+      "height": 392,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41396-023-01537-3": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41396_023_01537_3.png",
+      "page": 5,
+      "caption": "Fig. 4\nDistribution of auxotrophies in human gut microbiomes from 185 healthy adults, their association with diversity, and serum\nmetabolite levels. A Boxplots display the abundance of amino acid auxotrophies in the human gut microbiome (n ",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41396-022-01318-4": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41396_022_01318_4.png",
+      "page": 3,
+      "caption": "Fig. 1\nSampling stations, water temperature and microbial richness in the epi- and mesopelagic between subantarctic and subarctic\nwaters of the Paciﬁc Ocean. A Stations between 52°S and 59°N. The colour code of the stations refers to their ",
+      "width": 1309,
+      "height": 806,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41396-022-01314-8": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41396_022_01314_8.png",
+      "page": 4,
+      "caption": "Fig. 1\nOutcome of invasion in MWF or MWF + AA. A Red lines: abundances of the four invader species in MWF at different transfers,\nquantiﬁed at ﬁrst inoculation and before each transfer. The four invader species were grown alone or inoculate",
+      "width": 1309,
+      "height": 755,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41396-022-01313-9": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41396_022_01313_9.png",
+      "page": 4,
+      "caption": "Fig. 1\nEffect of C. atlanticus ﬁltrate on growth and morphology of T. pseudonana. A Growth of T. pseudonana cultured with 33% v/v C.\natlanticus ﬁltrate (orange) or with 33% v/v control bacterial media (black). Black arrows indicate sampling",
+      "width": 1309,
+      "height": 861,
+      "method": "caption-anchor"
+    },
+    "10.1186/s40168-022-01399-5": {
+      "crop_path": ".crops/seeds/seed-10_1186_s40168_022_01399_5.png",
+      "page": 3,
+      "caption": "Fig. 1  Infection reduces microbiome richness at the site of infection, and the Ascaris microbiome is less rich than its environment. A Experimental \ndesign. German Landrace pigs were infected with either two inoculums of 1000 Ascaris eggs ",
+      "width": 1309,
+      "height": 923,
+      "method": "caption-anchor"
+    },
+    "10.1186/s40168-023-01711-x": {
+      "crop_path": ".crops/seeds/seed-10_1186_s40168_023_01711_x.png",
+      "page": 4,
+      "caption": "Fig. 1  Species and number of samples collected at the different geographical locations. Collection depths (in brackets) and the number of samples \nper condition (blue for 0% tissue loss and red for 90% tissue loss) are indicated next to th",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1186/s40168-024-01954-2": {
+      "crop_path": ".crops/seeds/seed-10_1186_s40168_024_01954_2.png",
+      "page": 3,
+      "caption": "largest-embedded-image",
+      "width": 635,
+      "height": 635,
+      "method": "largest-image"
+    },
+    "10.1093/nar/gkac587": {
+      "crop_path": ".crops/seeds/seed-10_1093_nar_gkac587.png",
+      "page": 4,
+      "caption": "Extended Data Fig.1a-e, Supplementary Methods), importantly aiming to significantly \n79",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1093/nar/gkac567": {
+      "crop_path": ".crops/seeds/seed-10_1093_nar_gkac567.png",
+      "page": 2,
+      "caption": "GRAPHICAL ABSTRACT",
+      "width": 1351,
+      "height": 580,
+      "method": "caption-anchor"
+    },
+    "10.1093/nar/gkac982": {
+      "crop_path": ".crops/seeds/seed-10_1093_nar_gkac982.png",
+      "page": 3,
+      "caption": "(15) (Figure 1). We acquired raw read count data and processed each dataset with the BAGEL2 \n57",
+      "width": 1350,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1093/nar/gkad317": {
+      "crop_path": ".crops/seeds/seed-10_1093_nar_gkad317.png",
+      "page": 4,
+      "caption": "system-specific number of genes of each other (Figure 1).",
+      "width": 1350,
+      "height": 485,
+      "method": "caption-anchor"
+    },
+    "10.1093/nar/gkad355": {
+      "crop_path": ".crops/seeds/seed-10_1093_nar_gkad355.png",
+      "page": 3,
+      "caption": "Figure 1. TransCRISPR interface and query steps.",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41587-021-01009-z": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_021_01009_z.png",
+      "page": 4,
+      "caption": "Fig. 2 | Large-scale validation of the engineered CRISPR–Cas12f system. a, Common sequences targetable by the SpCas9, AsCas12a and Cas12f systems \nand the gRNA formulations for each system. TTTR indicates TTTA or TTTG. b, A heatmap for inde",
+      "width": 1309,
+      "height": 892,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41587-022-01256-8": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_022_01256_8.png",
+      "page": 4,
+      "caption": "Fig. 2 | Evolved DddA variants improve mitochondrial base editing activity at 5′-TC. a, Mutations within the DddA gene of T7-DdCBE. Variants were \nisolated after evolution of canonical T7-DdCBE using PANCE and PACE in strain 4 transformed w",
+      "width": 1309,
+      "height": 1031,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41587-023-01680-4": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_023_01680_4.png",
+      "page": 5,
+      "caption": "included inhibitors of ACC, FAS and DGAT2, a FXR agonist, as well as \nrecombinant hFGF19. Using live imaging of APOB−/− organoids follow-\ning treatment with ACCi we could trace drug effects in real time, which \nrevealed an extensive reducti",
+      "width": 1309,
+      "height": 1041,
+      "method": "largest-image"
+    },
+    "10.1038/s41587-023-01759-y": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_023_01759_y.png",
+      "page": 3,
+      "caption": "CRISPR–Cas arming of phages to target E. coli\nTo CRISPR–Cas arm the selected lytic phages and generate a library \nof CAPs, the type I-E CRISPR–Cas system of E. coli39 was engineered \n(Supplementary Fig. 1) to target phylogenetically diverse",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41587-023-01988-1": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_023_01988_1.png",
+      "page": 4,
+      "caption": "Fig. 2 | SHM-seq accurately captures bacterial representation and \nabundances in SPF and ASF mice. a, Bacterial reference of the mouse gut \nmicrobiome. Phylogenetic tree of SPF colonic content, representing the 65 \nspecies colored to highli",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41587-024-02437-3": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_024_02437_3.png",
+      "page": 3,
+      "caption": "Fig. 1 | Directed evolution of GeoCas9 improves its editing efficiency by orders \nof magnitude and broadens its PAM compatibility. a, Schematic diagram \nof the direct evolution system used to evolve GeoCas9 based on bacterial \nselection. AM",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41587-024-02540-5": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_024_02540_5.png",
+      "page": 4,
+      "caption": "To elucidate the mechanism that enriches MAP1B mRNAs \nat the cell periphery, we performed live-cell imaging. Strikingly, \nunlike NOTCH2, we frequently observed linear transport of MAP1B \nmRNAs toward the cell edge, upon which they remained ",
+      "width": 1309,
+      "height": 1041,
+      "method": "largest-image"
+    },
+    "10.1038/s41587-024-02356-3": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_024_02356_3.png",
+      "page": 5,
+      "caption": "First, we conducted gene editing experiments using plasmid \ndsDNA donors in TREX1-suppressed or wild-type HeLa cells. We \nobserved a significantly lower starting HDR efficiency when plasmid \nDNA templates were employed45. Consistent with an",
+      "width": 1309,
+      "height": 1041,
+      "method": "largest-image"
+    },
+    "10.1038/s41587-024-02224-0": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_024_02224_0.png",
+      "page": 4,
+      "caption": "Fig. 2 | MultiAsCas12a-KRAB (R1226A/E174R/S542R/K548R), an engineered \nvariant that favors a nicked DNA intermediate, substantially improves \nlentivirally delivered CRISPRi activity. a, Model of Cas12a DNA binding and \ncleavage states for w",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41587-024-02238-8": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_024_02238_8.png",
+      "page": 2,
+      "caption": "Fig. 1 | BreakTag profiles CRISPR on-target and off-target DSBs. a, Scheme \ndepicting the experimental workflow for BreakTag (Supplementary Note 1).  \nb, Representative IGV snapshot showing processed BreakTag data of the on-target \nDSB of t",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41587-024-02512-9": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_024_02512_9.png",
+      "page": 4,
+      "caption": "refined the design to achieve a final ratio of 55–45% active to inactive \nsgRNAs for the StAR 4GN vector (GFP–neomycin) in vitro (Fig. 2a). \nThis ratio was reproducible across three different cell lines in vitro \nand across different viral ",
+      "width": 1309,
+      "height": 960,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41587-026-03129-w": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41587_026_03129_w.png",
+      "page": 5,
+      "caption": "because of differences in transfection efficiency of AsCas12a–GFP or \nGFP alone, we confirmed that the MFI of GFP across all groups remained \nconsistent (Fig. 2d). Comparing the fold change in mCherry MFI across \nthe different ΨDNA construc",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41467-022-32805-z": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_022_32805_z.png",
+      "page": 3,
+      "caption": "Fig. 1 | The reconstruction of sequence catalog from the early-life human gut\nmicrobiome. a The number and proportion of fecal metagenomes stratiﬁed by\nclinical features including age, gender, delivery mode, gestational age, and feeding\npat",
+      "width": 1309,
+      "height": 1040,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41467-022-29161-3": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_022_29161_3.png",
+      "page": 4,
+      "caption": "N2O emissions to the absolute abundance of main genes involved\nin the N cycle using quantitative polymerase chain reaction\n(qPCR). The abundance of archaeal ammonia monooxygenase\n(archaeal amoA; r = 0.458, p < 0.001) and bacterial amoA (bac",
+      "width": 1309,
+      "height": 1041,
+      "method": "largest-image"
+    },
+    "10.1038/s41467-022-28402-9": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_022_28402_9.png",
+      "page": 5,
+      "caption": "Using a coverage 1X coverage as the cut-off of presence/\nabsence, we found that 3032, 3081, and 4141 MAGs were present\nin at least one sample from the three sections (Fig. 3a). According\nto this criterion, we found that 1692 (34% out 4960) ",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41467-022-34862-w": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_022_34862_w.png",
+      "page": 5,
+      "caption": "Fig. 2 | Travelers’ gut microbiome compositions change throughout travel,\nwith diarrhea-causing large-scale disruptions. a Taxonomic diversity (Shannon\nindex) of subjects’ microbiomes throughout their length of stay, as days post-\narrival. ",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41467-022-33395-6": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_022_33395_6.png",
+      "page": 5,
+      "caption": "Fig. 3 | The dysbiotic gut microbiome in COVID-19 in patients from NYU Lan-\ngone Health (n = 60) and Yale New Haven Hospital (n = 36) is associated with\nsecondary bloodstream infections. a Bacterial family composition in stool sam-\nples (Ya",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41467-023-39964-7": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_023_39964_7.png",
+      "page": 4,
+      "caption": "which contained an IS10-aborted CRISPR-Cas system, a large number\nof transformants were still observed in CRISPR interference assays,\ninstead of inducing a canonical DNA damage (Fig. 3c). This may be due\nto a low level of cas operon transcr",
+      "width": 1309,
+      "height": 987,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41467-023-40553-x": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_023_40553_x.png",
+      "page": 5,
+      "caption": "We quantiﬁed antibiotic resistance gene(ARG) expression in our\ntreatment groups and found that the ﬁber diet had greater ARG\nexpression from Proteobacterial species compared to glucose (Sup-\nplementary Fig. 4). However, despite this ARG exp",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41467-023-42967-z": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_023_42967_z.png",
+      "page": 5,
+      "caption": "Alphaproteobacteria, Betaproteobacteria and Actinobacteria were the\nmajor host taxa in post-desiccation soil. We calculated the average viral\ncopies per host (VPH) as an estimation of the degree of phage infection\nacross host populations. T",
+      "width": 1309,
+      "height": 987,
+      "method": "largest-image"
+    },
+    "10.1038/s41467-023-36825-1": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_023_36825_1.png",
+      "page": 5,
+      "caption": "Fig. 2 | Distribution of bacterial taxa between the centers and inﬂuence of\nprobiotic species. a Box plot of relative abundances of the top ten bacterial genera\nper center (amplicon data, tp7, n = 23 biologically independent samples, DSeq2)",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41467-023-44289-6": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_023_44289_6.png",
+      "page": 5,
+      "caption": "differed between the two cohorts (PERMANOVA; P = 0.02, Fig. S4). In\naddition, Escherichia MAGs belonging to four main species correlated\nwith ARG proﬁles (PERMANOVA; P = 0.01, Fig. S4). However, we did not\nﬁnd an ARG proﬁle in Escherichia t",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41467-023-38500-x": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_023_38500_x.png",
+      "page": 5,
+      "caption": "Fig. 2 | Bray-Curtis based MDS ordinations showing differences in microbial\ncommunity composition within each biomes. a Between Millepora, Porites and\nPocillopora and b their overall community composition for the 10 most abundant\nbacterial ",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41467-024-51894-6": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_024_51894_6.png",
+      "page": 5,
+      "caption": "each smORF and small protein family, we provide comprehensive\nannotations, including taxonomy, habitats, and CDs. Previously, most\nof the widely studied microbial small proteins were accidentally dis-\ncovered in isolated and cultured bacter",
+      "width": 1309,
+      "height": 1041,
+      "method": "largest-image"
+    },
+    "10.1038/s41467-025-64706-2": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_025_64706_2.png",
+      "page": 5,
+      "caption": "To test if the viral and bacterial community compositions are\nlinked, we used Mantel tests using Jaccard distances. Dissimilarities in\ncomposition between bacteria and phages in individual bees showed a\nsigniﬁcant correlation, with the high",
+      "width": 1309,
+      "height": 1041,
+      "method": "largest-image"
+    },
+    "10.1038/s41467-025-67680-x": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41467_025_67680_x.png",
+      "page": 3,
+      "caption": "Fig. 1 | Effects of HFD feeding on the composition of the cecal microbiome in\nthe BXD mouse genetic reference population. a Schematic of the experimental\npipeline of the postprandial BXD study9. Plasma and fecal samples were collected at\n20",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-022-01249-y": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_022_01249_y.png",
+      "page": 4,
+      "caption": "Fig. 2 | CORe discriminates between fitness-conferring and non-fitness-\nconferring chemically reactive sites. a, Workflow of CORe for functional \ninterrogation of highly electrophile-sensitive cysteines in T. gondii. A single \npCORe CRISPR ",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-022-01258-x": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_022_01258_x.png",
+      "page": 3,
+      "caption": "We designed a panel of Cas13 crRNAs targeting T4 transcripts \nwith diverse design criteria (Fig. 2c)46. Targeted regions of T446 RNA \nsequences included essential genes (major capsid protein (mcp), tran-\nscriptional activator motA), a condi",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-022-01244-3": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_022_01244_3.png",
+      "page": 3,
+      "caption": "Fig. 1 | V. paradoxus CL14 iadD and iadE are necessary and sufficient for \nIAA degradation and metabolic signal interference on Arabidopsis. a, IAA \ndegradation locus in V. paradoxus CL14. Genes are identified above by the last \ntwo digits ",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-022-01213-w": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_022_01213_w.png",
+      "page": 4,
+      "caption": "Fig. 3 | Probiotics were the most significant co-variate associated with the microbiome of preterm infants. a, Transition model showing the progression of \nsamples through each PGCT from DOL 0 to DOL 69, based on probiotic type. The nodes a",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-022-01219-4": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_022_01219_4.png",
+      "page": 2,
+      "caption": "Fig. 1 | Selection strategy for identifying phage defence systems. A fosmid library of random ~40 kb fragments of genomic DNA from 71 E. coli strains \nwas transformed into an E. coli K12 host and then challenged with three different phages.",
+      "width": 1309,
+      "height": 667,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-023-01520-w": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_023_01520_w.png",
+      "page": 5,
+      "caption": "Phosphorus availability tended to be negatively associated with \ninoculation success in previous studies35. In our study, phosphorus \nexplained less than 2% of the variation in MGR, which was also reflected \nin the outcome of the fertilizer",
+      "width": 1309,
+      "height": 1041,
+      "method": "largest-image"
+    },
+    "10.1038/s41564-023-01500-0": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_023_01500_0.png",
+      "page": 4,
+      "caption": "Fig. 2 | Overview of the most abundant taxa in the vaginal microbiome of \nthe Isala cohort with focus on the Lactobacillus taxa. a, Maximum-likelihood \nphylogeny of species of the genus Lactobacillus inferred from the amino acid \nsequences ",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-024-01853-0": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_024_01853_0.png",
+      "page": 3,
+      "caption": "Fig. 1 | Drug supplementation of faecal samples impacts biomass accumulation \nand microbiota composition. a, Schematic representation of faecal sample \nincubations with the drugs entacapone (ENT) and loxapine (LOX). Samples from 6 \ndifferen",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-025-02180-8": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_025_02180_8.png",
+      "page": 3,
+      "caption": "types III and VII (Fig. 2a). This connection is also supported by the \nspecific similarity between the Cas5 proteins of type VII and sub-\ntype III-D9. The catalytic residues of Cas7 that are required for \nthe target RNA cleavage in type III",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-025-02172-8": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_025_02172_8.png",
+      "page": 2,
+      "caption": "Fig. 1 | Anoxia causes Fnr-dependent activation of CRISPR–Cas immunity in \nC. rodentium. a, A schematic of the C. rodentium cas locus. b, RNA sequencing \n(RNA-seq) results from the cas locus of C. rodentium cultured under oxic or \nanoxic co",
+      "width": 1309,
+      "height": 884,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-025-02150-0": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_025_02150_0.png",
+      "page": 3,
+      "caption": "ThsB1, ThsB2 and Mhp form an active complex in vivo\nTo determine whether Mhp directly interacts with the Sau–Thoeris \nsensors, we introduced hexahistidyl (His6) and 3× Flag tags to ThsB1 \n(N terminus) or ThsB2 (C terminus), which did not af",
+      "width": 1309,
+      "height": 1041,
+      "method": "largest-image"
+    },
+    "10.1038/s41564-026-02499-w": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_026_02499_w.png",
+      "page": 5,
+      "caption": "The DhPER1EY is responsible for thiamine-mediated  \nA. laibachii promotion in planta\nWe sought to confirm the genetic and functional importance of DhPER1 \nin A. laibachii promotion. We developed an electroporation-based \ntransformation and ",
+      "width": 1309,
+      "height": 1041,
+      "method": "largest-image"
+    },
+    "10.1038/s41564-024-01856-x": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_024_01856_x.png",
+      "page": 3,
+      "caption": "Fig. 1 | PRIMA study design and variations in gut environmental factors, gut \nmicrobiome and metabolomes. a, PRIMA study design. The study included \ntwo site visits, at which fasting blood and breath samples were taken. At visit \n1, anthrop",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    },
+    "10.1038/s41564-024-01800-z": {
+      "crop_path": ".crops/seeds/seed-10_1038_s41564_024_01800_z.png",
+      "page": 5,
+      "caption": "with 45 MAGs correlating with CO2, and 29 MAGs correlating with CH4 \n(Supplementary Data 5). Here we focus the discussion only on five of \nthose genomes that were also found to significantly contribute to com-\nmunity assembly (Fig. 3a,b). T",
+      "width": 1309,
+      "height": 1041,
+      "method": "caption-anchor"
+    }
+  },
+  "skipped": {
+    "10.1038/s41579-024-01141-y": "non_oa_confirmed",
+    "10.1038/nrmicro3496": "non_oa_confirmed",
+    "10.1038/s41596-022-00747-x": "non_oa_confirmed",
+    "10.1038/nmicrobiol.2016.255": "non_oa_confirmed",
+    "10.1038/nmicrobiol.2016.102": "non_oa_confirmed"
+  },
+  "failed": {
+    "10.1002/anie.202206106": {
+      "reason": "pdf_download_failed",
+      "title": "Genome Mining Enabled by Biosynthetic Characterization Uncovers a Class of Benzoxazolinate-Containing Natural Products in Diverse Bacteria.",
+      "year": 2022,
+      "venue": "Angewandte Chemie International Edition",
+      "pmcid": "PMC10098953",
+      "tried_urls": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anie.202206106",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10098953/pdf/ANIE-61-0.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1002_anie_202206106.pdf"
+    },
+    "10.1128/msystems.00846-21": {
+      "reason": "pdf_download_failed",
+      "title": "Hidden Treasures: Microbial Natural Product Biosynthesis off the Beaten Path.",
+      "year": 2021,
+      "venue": "mSystems",
+      "pmcid": "PMC12338139",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12338139/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_msystems_00846_21.pdf"
+    },
+    "10.1021/acssynbio.2c00130": {
+      "reason": "pdf_download_failed",
+      "title": "Synthetic Biology Toolbox, Including a Single-Plasmid CRISPR-Cas9 System to Biologically Engineer the Electrogenic, Metal-Resistant Bacterium <i>Cupriavidus metallidurans</i> CH34.",
+      "year": 2022,
+      "venue": "ACS Synthetic Biology",
+      "pmcid": "PMC9680026",
+      "tried_urls": [
+        "https://nottingham-repository.worktribe.com/file/12898093/1/Synthetic%20Biology%20Toolbox%2C%20Including%20a%20Single-Plasmid%20CRISPR-Cas9%20System%20to%20Biologically%20Engineer%20the%20Electrogenic%2C%20Metal-Resistant%20Bacterium%20Cupriavidus%20metallidurans%20CH34"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1021_acssynbio_2c00130.pdf"
+    },
+    "10.1021/acssynbio.2c00175": {
+      "reason": "crop_failed",
+      "title": "ACtivE: Assembly and CRISPR-Targeted <i>in Vivo</i> Editing for Yeast Genome Engineering Using Minimum Reagents and Time.",
+      "year": 2022,
+      "venue": "ACS Synthetic Biology",
+      "pdf_path": ".pdfs/seeds/seed-10_1021_acssynbio_2c00175.pdf"
+    },
+    "10.1021/acssynbio.2c00260": {
+      "reason": "pdf_download_failed",
+      "title": "Synonymous Codons and Hydrophobicity Optimization of Post-translational Signal Peptide PelB Increase Phage Display Efficiency of DARPins.",
+      "year": 2022,
+      "venue": "ACS Synthetic Biology",
+      "pmcid": "PMC9594773",
+      "tried_urls": [
+        "https://pubs.acs.org/doi/pdf/10.1021/acssynbio.2c00260",
+        "https://pubs.acs.org/asbcd6/article-pdf/11/10/3174/5722703/sb2c00260.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1021_acssynbio_2c00260.pdf"
+    },
+    "10.1021/acssynbio.3c00299": {
+      "reason": "pdf_download_failed",
+      "title": "A Rapid Antibody Enhancement Platform in <i>Saccharomyces cerevisiae</i> Using an Improved, Diversifying CRISPR Base Editor.",
+      "year": 2023,
+      "venue": "ACS Synthetic Biology",
+      "pmcid": "PMC10661033",
+      "tried_urls": [
+        "https://pubs.acs.org/doi/pdf/10.1021/acssynbio.3c00299",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10661033/pdf/sb3c00299.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1021_acssynbio_3c00299.pdf"
+    },
+    "10.1021/acssynbio.4c00650": {
+      "reason": "pdf_download_failed",
+      "title": "Biosynthesis of Antimicrobial Ornithine-Containing Lacticin 481 Analogues by Use of a Combinatorial Biosynthetic Pathway in &lt;i&gt;Escherichia coli&lt;/i&gt;.",
+      "year": 2024,
+      "venue": "ACS Synthetic Biology",
+      "pmcid": "PMC11669161",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11669161/pdf/sb4c00650.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1021_acssynbio_4c00650.pdf"
+    },
+    "10.1021/acssynbio.6c00274": {
+      "reason": "pdf_download_failed",
+      "title": "Tandem-sgRNA Provides an Effective Reverse Genetic Approach for Suppression of Streptomyces Biosynthetic Gene Clusters and Secondary Metabolism.",
+      "year": 2026,
+      "venue": "ACS Synthetic Biology",
+      "pmcid": "PMC13505331",
+      "tried_urls": [
+        "https://pubs.acs.org/doi/pdf/10.1021/acssynbio.6c00274?ref=article_openPDF",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13505331/pdf/sb6c00274.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1021_acssynbio_6c00274.pdf"
+    },
+    "10.1021/acssynbio.2c00409": {
+      "reason": "pdf_download_failed",
+      "title": "Control of λ Lysogenic <i>Escherichia coli</i> Cells by Synthetic λ Phage Carrying <i>cI</i><sup><i>antisense</i></sup>.",
+      "year": 2022,
+      "venue": "ACS Synthetic Biology",
+      "pmcid": "PMC9680875",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9680875/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1021_acssynbio_2c00409.pdf"
+    },
+    "10.1021/acssynbio.4c00265": {
+      "reason": "pdf_download_failed",
+      "title": "CRISPR Diagnostics for Quantification and Rapid Diagnosis of Myotonic Dystrophy Type 1 Repeat Expansion Disorders.",
+      "year": 2024,
+      "venue": "ACS Synthetic Biology",
+      "pmcid": "PMC11669157",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11669157/pdf/sb4c00265.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1021_acssynbio_4c00265.pdf"
+    },
+    "10.1021/acssynbio.4c00542": {
+      "reason": "pdf_download_failed",
+      "title": "Balanced Training Sets Improve Deep Learning-Based Prediction of CRISPR sgRNA Activity.",
+      "year": 2024,
+      "venue": "ACS Synthetic Biology",
+      "pmcid": "PMC11574921",
+      "tried_urls": [
+        "https://pubs.acs.org/doi/pdf/10.1021/acssynbio.4c00542?ref=article_openPDF",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11574921/pdf/sb4c00542.pdf",
+        "https://escholarship.org/content/qt4n64r36r/qt4n64r36r.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1021_acssynbio_4c00542.pdf"
+    },
+    "10.1021/acssynbio.5c00864": {
+      "reason": "pdf_download_failed",
+      "title": "Machine-Learning-Assisted Pathway Optimization in Large Combinatorial Design Spaces: A p-Coumaric Acid Case Study.",
+      "year": 2026,
+      "venue": "ACS Synthetic Biology",
+      "pmcid": "PMC13505332",
+      "tried_urls": [
+        "https://pubs.acs.org/asbcd6/article-pdf/15/8/3146/66162443/acssynbio.5c00864.pdf",
+        "https://repository.tudelft.nl/file/File_6902111d-781f-43e1-b976-e698027f5d33"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1021_acssynbio_5c00864.pdf"
+    },
+    "10.1093/bioinformatics/btac184": {
+      "reason": "pdf_download_failed",
+      "title": "MetaSquare: an integrated metadatabase of 16S rRNA gene amplicon for microbiome taxonomic classification.",
+      "year": 2022,
+      "venue": "Bioinformatics",
+      "pmcid": "PMC9113242",
+      "tried_urls": [
+        "https://academic.oup.com/bioinformatics/article-pdf/38/10/2930/49009734/btac184.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_bioinformatics_btac184.pdf"
+    },
+    "10.1093/bioinformatics/btac082": {
+      "reason": "pdf_download_failed",
+      "title": "Microbiome Modelling Toolbox 2.0: efficient, tractable modelling of microbiome communities.",
+      "year": 2022,
+      "venue": "Bioinformatics",
+      "pmcid": "PMC9004645",
+      "tried_urls": [
+        "https://academic.oup.com/bioinformatics/article-pdf/38/8/2367/43369971/btac082.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_bioinformatics_btac082.pdf"
+    },
+    "10.1093/bioinformatics/btac506": {
+      "reason": "pdf_download_failed",
+      "title": "PanTools v3: functional annotation, classification and phylogenomics.",
+      "year": 2022,
+      "venue": "Bioinformatics",
+      "pmcid": "PMC9477522",
+      "tried_urls": [
+        "https://academic.oup.com/bioinformatics/article-pdf/38/18/4403/45878259/btac506.pdf",
+        "https://edepot.wur.nl/580443"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_bioinformatics_btac506.pdf"
+    },
+    "10.1093/bioinformatics/btad120": {
+      "reason": "pdf_download_failed",
+      "title": "PhaGAA: an integrated web server platform for phage genome annotation and analysis.",
+      "year": 2023,
+      "venue": "Bioinformatics",
+      "pmcid": "PMC10013646",
+      "tried_urls": [
+        "https://academic.oup.com/bioinformatics/article-pdf/39/3/btad120/49523754/btad120.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10013646/pdf/btad120.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_bioinformatics_btad120.pdf"
+    },
+    "10.1093/bioinformatics/btad308": {
+      "reason": "pdf_download_failed",
+      "title": "TRASH: Tandem Repeat Annotation and Structural Hierarchy.",
+      "year": 2023,
+      "venue": "Bioinformatics",
+      "pmcid": "PMC10199239",
+      "tried_urls": [
+        "https://academic.oup.com/bioinformatics/advance-article-pdf/doi/10.1093/bioinformatics/btad308/50267442/btad308.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10199239/pdf/btad308.pdf",
+        "https://www.repository.cam.ac.uk/bitstreams/088106bb-69ec-43f7-92f1-836ae678c370/download"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_bioinformatics_btad308.pdf"
+    },
+    "10.1093/bioinformatics/btad150": {
+      "reason": "pdf_download_failed",
+      "title": "nf-core/isoseq: simple gene and isoform annotation with PacBio Iso-Seq long-read sequencing.",
+      "year": 2023,
+      "venue": "Bioinformatics",
+      "pmcid": "PMC10199315",
+      "tried_urls": [
+        "https://academic.oup.com/bioinformatics/advance-article-pdf/doi/10.1093/bioinformatics/btad150/49628097/btad150.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10199315/pdf/btad150.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_bioinformatics_btad150.pdf"
+    },
+    "10.1093/bioinformatics/btaf610": {
+      "reason": "pdf_download_failed",
+      "title": "HI-FEVER: a Nextflow pipeline for the high-throughput discovery and annotation of endogenous viral elements.",
+      "year": 2025,
+      "venue": "Bioinformatics",
+      "pmcid": "PMC12707981",
+      "tried_urls": [
+        "https://academic.oup.com/bioinformatics/article-pdf/41/12/btaf610/65246986/btaf610.pdf",
+        "https://ora.ox.ac.uk/objects/uuid:9e64a608-c31d-4572-80a1-1a5ccfc97cd8/files/rpg15bh064"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_bioinformatics_btaf610.pdf"
+    },
+    "10.1093/bioinformatics/btaf365": {
+      "reason": "pdf_download_failed",
+      "title": "Annotation matters: the effect of structural gene annotation on orthology inference.",
+      "year": 2025,
+      "venue": "Bioinformatics",
+      "pmcid": "PMC12263111",
+      "tried_urls": [
+        "https://academic.oup.com/bioinformatics/advance-article-pdf/doi/10.1093/bioinformatics/btaf365/63580423/btaf365.pdf",
+        "https://iris.unil.ch/bitstreams/59649344-6d5c-481e-a4c8-cc11f1ce7de6/download"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_bioinformatics_btaf365.pdf"
+    },
+    "10.1093/bioinformatics/btag363": {
+      "reason": "pdf_download_failed",
+      "title": "AEGIS: an annotation extraction and genomic integration resource.",
+      "year": 2026,
+      "venue": "Bioinformatics",
+      "pmcid": "PMC13296998",
+      "tried_urls": [
+        "https://riunet.upv.es/bitstreams/1cd2402c-78ac-455a-aabc-0ef532e2c7a8/download"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_bioinformatics_btag363.pdf"
+    },
+    "10.1186/s13059-022-02657-3": {
+      "reason": "pdf_download_failed",
+      "title": "mbDenoise: microbiome data denoising using zero-inflated probabilistic principal components analysis.",
+      "year": 2022,
+      "venue": "Genome Biology",
+      "pmcid": "PMC9011970",
+      "tried_urls": [
+        "https://genomebiology.biomedcentral.com/track/pdf/10.1186/s13059-022-02657-3"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s13059_022_02657_3.pdf"
+    },
+    "10.1186/s13059-022-02655-5": {
+      "reason": "crop_failed",
+      "title": "LinDA: linear models for differential abundance analysis of microbiome compositional data.",
+      "year": 2022,
+      "venue": "Genome Biology",
+      "pdf_path": ".pdfs/seeds/seed-10_1186_s13059_022_02655_5.pdf"
+    },
+    "10.1186/s13059-023-03090-w": {
+      "reason": "crop_failed",
+      "title": "A genome catalog of the early-life human skin microbiome.",
+      "year": 2023,
+      "venue": "Genome Biology",
+      "pdf_path": ".pdfs/seeds/seed-10_1186_s13059_023_03090_w.pdf"
+    },
+    "10.1186/s13059-023-03131-4": {
+      "reason": "crop_failed",
+      "title": "Turnover of strain-level diversity modulates functional traits in the honeybee gut microbiome between nurses and foragers.",
+      "year": 2023,
+      "venue": "Genome Biology",
+      "pdf_path": ".pdfs/seeds/seed-10_1186_s13059_023_03131_4.pdf"
+    },
+    "10.1186/s13059-023-02858-4": {
+      "reason": "pdf_download_failed",
+      "title": "Leveraging explainable AI for gut microbiome-based colorectal cancer classification.",
+      "year": 2023,
+      "venue": "Genome Biology",
+      "pmcid": "PMC9912568",
+      "tried_urls": [
+        "https://genomebiology.biomedcentral.com/counter/pdf/10.1186/s13059-023-02858-4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9912568/pdf/13059_2023_Article_2858.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s13059_023_02858_4.pdf"
+    },
+    "10.1186/s13059-024-03205-x": {
+      "reason": "pdf_download_failed",
+      "title": "Early-life ruminal microbiome-derived indole-3-carboxaldehyde and prostaglandin D2 are effective promoters of rumen development.",
+      "year": 2024,
+      "venue": "Genome Biology",
+      "pmcid": "PMC10910749",
+      "tried_urls": [
+        "https://genomebiology.biomedcentral.com/counter/pdf/10.1186/s13059-024-03205-x",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910749/pdf/13059_2024_Article_3205.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s13059_024_03205_x.pdf"
+    },
+    "10.1186/s13059-025-03789-y": {
+      "reason": "pdf_download_failed",
+      "title": "Multi-omics insights into microbiome-rumen epithelium interaction mechanisms underlying subacute rumen acidosis tolerance in dairy goats.",
+      "year": 2025,
+      "venue": "Genome Biology",
+      "pmcid": "PMC12509349",
+      "tried_urls": [
+        "https://genomebiology.biomedcentral.com/counter/pdf/10.1186/s13059-025-03789-y"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s13059_025_03789_y.pdf"
+    },
+    "10.1186/s13059-025-03621-7": {
+      "reason": "pdf_download_failed",
+      "title": "Microbial inoculants modulate the rhizosphere microbiome, alleviate plant stress responses, and enhance maize growth at field scale.",
+      "year": 2025,
+      "venue": "Genome Biology",
+      "pmcid": "PMC12128319",
+      "tried_urls": [
+        "https://genomebiology.biomedcentral.com/counter/pdf/10.1186/s13059-025-03621-7",
+        "https://www.researchsquare.com/article/rs-4993260/latest.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s13059_025_03621_7.pdf"
+    },
+    "10.1093/ismejo/wrae228": {
+      "reason": "crop_failed",
+      "title": "Microbiome science of human excrement composting.",
+      "year": 2024,
+      "venue": "ISME Journal",
+      "pdf_path": ".pdfs/seeds/seed-10_1093_ismejo_wrae228.pdf"
+    },
+    "10.1093/ismejo/wrae198": {
+      "reason": "pdf_download_failed",
+      "title": "Trans-aconitic acid assimilation system as a widespread bacterial mechanism for environmental adaptation.",
+      "year": 2024,
+      "venue": "ISME Journal",
+      "pmcid": "PMC11495376",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11495376/pdf/wrae198.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_ismejo_wrae198.pdf"
+    },
+    "10.1093/ismejo/wrag016": {
+      "reason": "pdf_download_failed",
+      "title": "Downy mildew disease-suppressive soils transmit a protective core microbiome to the phyllosphere.",
+      "year": 2025,
+      "venue": "ISME Journal",
+      "pmcid": "PMC12927876",
+      "tried_urls": [
+        "https://www.researchsquare.com/article/rs-6693507/latest.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_ismejo_wrag016.pdf"
+    },
+    "10.1093/ismejo/wraf162": {
+      "reason": "pdf_download_failed",
+      "title": "Habitat filtering more than microbiota origin controls microbiome transplant outcomes in soil.",
+      "year": 2025,
+      "venue": "ISME Journal",
+      "pmcid": "PMC12368958",
+      "tried_urls": [
+        "https://academic.oup.com/ismej/advance-article-pdf/doi/10.1093/ismejo/wraf162/63919069/wraf162.pdf",
+        "https://iris.unil.ch/bitstreams/252d4956-1bf4-4710-9f6e-90e45b773bd9/download"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_ismejo_wraf162.pdf"
+    },
+    "10.1093/ismejo/wrag246": {
+      "reason": "pdf_download_failed",
+      "title": "Symbiotic interactions and climate change implications of the octocoral microbiome.",
+      "year": 2026,
+      "venue": "ISME Journal",
+      "pmcid": "PMC13688358",
+      "tried_urls": [
+        "https://academic.oup.com/ismej/advance-article-pdf/doi/10.1093/ismejo/wrag246/71089140/wrag246.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13688358/pdf/wrag246.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_ismejo_wrag246.pdf"
+    },
+    "10.1093/ismejo/wrag270": {
+      "reason": "pdf_download_failed",
+      "title": "Selective plant-microbe communication shapes microbiome-assisted immunity.",
+      "year": 2026,
+      "venue": "ISME Journal",
+      "pmcid": "PMC13723766",
+      "tried_urls": [
+        "https://academic.oup.com/ismej/advance-article-pdf/doi/10.1093/ismejo/wrag270/72066552/wrag270.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13723766/pdf/wrag270.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_ismejo_wrag270.pdf"
+    },
+    "10.1128/mbio.02963-22": {
+      "reason": "crop_failed",
+      "title": "Serine Deamination Is a New Acid Tolerance Mechanism Observed in Uropathogenic Escherichia coli.",
+      "year": 2022,
+      "venue": "mBio",
+      "pdf_path": ".pdfs/seeds/seed-10_1128_mbio_02963_22.pdf"
+    },
+    "10.1128/mbio.01794-22": {
+      "reason": "crop_failed",
+      "title": "Longitudinal Analysis of the Microbiome and Metabolome in the 5xfAD Mouse Model of Alzheimer's Disease.",
+      "year": 2022,
+      "venue": "mBio",
+      "pdf_path": ".pdfs/seeds/seed-10_1128_mbio_01794_22.pdf"
+    },
+    "10.1128/mbio.03017-22": {
+      "reason": "pdf_download_failed",
+      "title": "Phage Therapy for Mosquito Larval Control: a Proof-of-Principle Study.",
+      "year": 2022,
+      "venue": "mBio",
+      "pmcid": "PMC9765668",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9765668/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_mbio_03017_22.pdf"
+    },
+    "10.1128/mbio.02995-22": {
+      "reason": "crop_failed",
+      "title": "Rotavirus NSP1 Subverts the Antiviral Oligoadenylate Synthetase-RNase L Pathway by Inducing RNase L Degradation.",
+      "year": 2022,
+      "venue": "mBio",
+      "pdf_path": ".pdfs/seeds/seed-10_1128_mbio_02995_22.pdf"
+    },
+    "10.1128/mbio.02322-24": {
+      "reason": "crop_failed",
+      "title": "The ribosome-associated quality control pathway supports survival in the absence of non-stop ribosome rescue factors.",
+      "year": 2024,
+      "venue": "mBio",
+      "pdf_path": ".pdfs/seeds/seed-10_1128_mbio_02322_24.pdf"
+    },
+    "10.1128/mbio.02864-25": {
+      "reason": "pdf_download_failed",
+      "title": "Cryo-EM structure of the QseG-QseE complex reveals an accessory protein-driven two-component system activation mechanism.",
+      "year": 2025,
+      "venue": "mBio",
+      "pmcid": "PMC12691602",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12691602/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_mbio_02864_25.pdf"
+    },
+    "10.1128/mbio.02944-25": {
+      "reason": "pdf_download_failed",
+      "title": "TetR- and LysR-type transcriptional regulators mediate multilayered control of T3SS1 by &lt;i&gt;Vibrio parahaemolyticus&lt;/i&gt; quorum sensing.",
+      "year": 2025,
+      "venue": "mBio",
+      "pmcid": "PMC12691590",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12691590/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_mbio_02944_25.pdf"
+    },
+    "10.1128/mbio.02341-25": {
+      "reason": "pdf_download_failed",
+      "title": "A synthetic gut microbiota provides an understanding of the maintenance and functional impact of phage.",
+      "year": 2025,
+      "venue": "mBio",
+      "pmcid": "PMC12691588",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12691588/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_mbio_02341_25.pdf"
+    },
+    "10.1128/mbio.01418-25": {
+      "reason": "pdf_download_failed",
+      "title": "mGem: Immune recognition and clearance of bacteriophages-implications for phage therapy.",
+      "year": 2025,
+      "venue": "mBio",
+      "pmcid": "PMC12691614",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12691614/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_mbio_01418_25.pdf"
+    },
+    "10.1128/mbio.02302-26": {
+      "reason": "pdf_download_failed",
+      "title": "The cell wall integrity pathway kinase Mpk1 regulates extracellular vesicle production and apoptotic-like vesicle release in &lt;i&gt;Cryptococcus neoformans&lt;/i&gt;.",
+      "year": 2026,
+      "venue": "mBio",
+      "pmcid": "PMC13753817",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13753817/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_mbio_02302_26.pdf"
+    },
+    "10.1128/mbio.03087-22": {
+      "reason": "pdf_download_failed",
+      "title": "Structures of Fission Yeast Inositol Pyrophosphate Kinase Asp1 in Ligand-Free, Substrate-Bound, and Product-Bound States.",
+      "year": 2022,
+      "venue": "mBio",
+      "pmcid": "PMC9765450",
+      "tried_urls": [
+        "https://www.osti.gov/servlets/purl/2423212"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_mbio_03087_22.pdf"
+    },
+    "10.1128/mbio.02835-22": {
+      "reason": "pdf_download_failed",
+      "title": "Genomic Insights into the Increased Occurrence of Campylobacteriosis Caused by Antimicrobial-Resistant Campylobacter coli.",
+      "year": 2022,
+      "venue": "mBio",
+      "pmcid": "PMC9765411",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9765411/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_mbio_02835_22.pdf"
+    },
+    "10.1128/mbio.02422-22": {
+      "reason": "pdf_download_failed",
+      "title": "Metabolic Promiscuity of an Orphan Small Alarmone Hydrolase Facilitates Bacterial Environmental Adaptation.",
+      "year": 2022,
+      "venue": "mBio",
+      "pmcid": "PMC9765508",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9765508/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_mbio_02422_22.pdf"
+    },
+    "10.1128/mbio.03120-22": {
+      "reason": "pdf_download_failed",
+      "title": "Varicella Vaccine: a Molecular Variant That May Contribute to Attenuation.",
+      "year": 2022,
+      "venue": "mBio",
+      "pmcid": "PMC9765671",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9765671/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1128_mbio_03120_22.pdf"
+    },
+    "10.1186/s40168-022-01437-2": {
+      "reason": "pdf_download_failed",
+      "title": "Mapping the early life gut microbiome in neonates with critical congenital heart disease: multiomics insights and implications for host metabolic and immunological health.",
+      "year": 2022,
+      "venue": "Microbiome",
+      "pmcid": "PMC9801562",
+      "tried_urls": [
+        "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-022-01437-2"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s40168_022_01437_2.pdf"
+    },
+    "10.1186/s40168-022-01442-5": {
+      "reason": "pdf_download_failed",
+      "title": "Evaluating the ecological hypothesis: early life salivary microbiome assembly predicts dental caries in a longitudinal case-control study.",
+      "year": 2022,
+      "venue": "Microbiome",
+      "pmcid": "PMC9791751",
+      "tried_urls": [
+        "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-022-01442-5",
+        "https://www.researchsquare.com/article/rs-848589/latest.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s40168_022_01442_5.pdf"
+    },
+    "10.1186/s40168-022-01435-4": {
+      "reason": "crop_failed",
+      "title": "Alterations of oral microbiota and impact on the gut microbiome in type 1 diabetes mellitus revealed by integrated multi-omic analyses.",
+      "year": 2022,
+      "venue": "Microbiome",
+      "pdf_path": ".pdfs/seeds/seed-10_1186_s40168_022_01435_4.pdf"
+    },
+    "10.1186/s40168-022-01439-0": {
+      "reason": "crop_failed",
+      "title": "Stochastic variational variable selection for high-dimensional microbiome data.",
+      "year": 2022,
+      "venue": "Microbiome",
+      "pdf_path": ".pdfs/seeds/seed-10_1186_s40168_022_01439_0.pdf"
+    },
+    "10.1186/s40168-022-01383-z": {
+      "reason": "pdf_download_failed",
+      "title": "Multi-genome metabolic modeling predicts functional inter-dependencies in the Arabidopsis root microbiome.",
+      "year": 2022,
+      "venue": "Microbiome",
+      "pmcid": "PMC9733318",
+      "tried_urls": [
+        "https://link.springer.com/content/pdf/10.1186/s40168-022-01383-z.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s40168_022_01383_z.pdf"
+    },
+    "10.1186/s40168-022-01385-x": {
+      "reason": "crop_failed",
+      "title": "Gut microbiome of helminth-infected indigenous Malaysians is context dependent.",
+      "year": 2022,
+      "venue": "Microbiome",
+      "pdf_path": ".pdfs/seeds/seed-10_1186_s40168_022_01385_x.pdf"
+    },
+    "10.1186/s40168-023-01677-w": {
+      "reason": "pdf_download_failed",
+      "title": "Salivary microbiome changes distinguish response to chemoradiotherapy in patients with oral cancer.",
+      "year": 2023,
+      "venue": "Microbiome",
+      "pmcid": "PMC10687843",
+      "tried_urls": [
+        "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-023-01677-w",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687843/pdf/40168_2023_Article_1677.pdf",
+        "https://scholarworks.indianapolis.iu.edu/bitstreams/3bfdcccd-08d4-4b7d-9bd9-05c04b3de9d5/download"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s40168_023_01677_w.pdf"
+    },
+    "10.1186/s40168-023-01701-z": {
+      "reason": "crop_failed",
+      "title": "Sequential host-bacteria and bacteria-bacteria interactions determine the microbiome establishment of Nematostella vectensis.",
+      "year": 2023,
+      "venue": "Microbiome",
+      "pdf_path": ".pdfs/seeds/seed-10_1186_s40168_023_01701_z.pdf"
+    },
+    "10.1186/s40168-023-01697-6": {
+      "reason": "pdf_download_failed",
+      "title": "Host species and habitat shape fish-associated bacterial communities: phylosymbiosis between fish and their microbiome.",
+      "year": 2023,
+      "venue": "Microbiome",
+      "pmcid": "PMC10658978",
+      "tried_urls": [
+        "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-023-01697-6",
+        "https://www.researchsquare.com/article/rs-1855419/latest.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10658978/pdf/40168_2023_Article_1697.pdf",
+        "https://uwindsor.scholaris.ca/bitstreams/7571be1f-8c0c-4695-8cef-912b6e7c250e/download",
+        "https://uwindsor.scholaris.ca/bitstreams/555aa607-10d5-4ee4-8595-645b536f5744/download"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s40168_023_01697_6.pdf"
+    },
+    "10.1186/s40168-025-02301-9": {
+      "reason": "pdf_download_failed",
+      "title": "From metabolic fingerprints to field solutions: engineering the apple rhizosphere microbiome via host-directed Bacillus recruitment for sustainable apple replant disease control.",
+      "year": 2025,
+      "venue": "Microbiome",
+      "pmcid": "PMC12836847",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12836847/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s40168_025_02301_9.pdf"
+    },
+    "10.1186/s40168-025-02298-1": {
+      "reason": "pdf_download_failed",
+      "title": "Down the drain: exploring wastewater's role in coastal microbiome transformations.",
+      "year": 2025,
+      "venue": "Microbiome",
+      "pmcid": "PMC12849601",
+      "tried_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12849601/pdf/"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1186_s40168_025_02298_1.pdf"
+    },
+    "10.1093/nar/gkac142": {
+      "reason": "crop_failed",
+      "title": "Spacer2PAM: A computational framework to guide experimental determination of functional CRISPR-Cas system PAM sequences.",
+      "year": 2022,
+      "venue": "Nucleic Acids Research",
+      "pdf_path": ".pdfs/seeds/seed-10_1093_nar_gkac142.pdf"
+    },
+    "10.1093/nar/gkac887": {
+      "reason": "pdf_download_failed",
+      "title": "CRISPR/Cas9-induced structural variations expand in T lymphocytes in vivo.",
+      "year": 2022,
+      "venue": "Nucleic Acids Research",
+      "pmcid": "PMC9638931",
+      "tried_urls": [
+        "https://academic.oup.com/nar/article-pdf/50/19/11128/46844519/gkac887.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_nar_gkac887.pdf"
+    },
+    "10.1093/nar/gkab1131": {
+      "reason": "pdf_download_failed",
+      "title": "CRISPRroots: on- and off-target assessment of RNA-seq data in CRISPR-Cas9 edited cells.",
+      "year": 2022,
+      "venue": "Nucleic Acids Research",
+      "pmcid": "PMC8887420",
+      "tried_urls": [
+        "https://academic.oup.com/nar/article-pdf/50/4/e20/42617686/gkab1131.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_nar_gkab1131.pdf"
+    },
+    "10.1093/nar/gkab1019": {
+      "reason": "pdf_download_failed",
+      "title": "GMrepo v2: a curated human gut microbiome database with special focus on disease markers and cross-dataset comparison.",
+      "year": 2022,
+      "venue": "Nucleic Acids Research",
+      "pmcid": "PMC8728112",
+      "tried_urls": [
+        "https://academic.oup.com/nar/article-pdf/50/D1/D777/42057821/gkab1019.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_nar_gkab1019.pdf"
+    },
+    "10.1093/nar/gkad425": {
+      "reason": "pdf_download_failed",
+      "title": "CRISPRimmunity: an interactive web server for CRISPR-associated Important Molecular events and Modulators Used in geNome edIting Tool identifYing.",
+      "year": 2023,
+      "venue": "Nucleic Acids Research",
+      "pmcid": "PMC10320192",
+      "tried_urls": [
+        "https://academic.oup.com/nar/advance-article-pdf/doi/10.1093/nar/gkad425/50417716/gkad425.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10320192/pdf/gkad425.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_nar_gkad425.pdf"
+    },
+    "10.1093/nar/gkad498": {
+      "reason": "pdf_download_failed",
+      "title": "Global transmission of broad-host-range plasmids derived from the human gut microbiome.",
+      "year": 2023,
+      "venue": "Nucleic Acids Research",
+      "pmcid": "PMC10450197",
+      "tried_urls": [
+        "https://academic.oup.com/nar/advance-article-pdf/doi/10.1093/nar/gkad498/50527534/gkad498.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10450197/pdf/gkad498.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_nar_gkad498.pdf"
+    },
+    "10.1093/nar/gkad685": {
+      "reason": "pdf_download_failed",
+      "title": "The hologenome of Daphnia magna reveals possible DNA methylation and microbiome-mediated evolution of the host genome.",
+      "year": 2023,
+      "venue": "Nucleic Acids Research",
+      "pmcid": "PMC10570034",
+      "tried_urls": [
+        "https://academic.oup.com/nar/advance-article-pdf/doi/10.1093/nar/gkad685/51276976/gkad685.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10570034/pdf/gkad685.pdf",
+        "http://repositori.upf.edu/bitstream/10230/58532/1/Chaturvedi_nar_holo.pdf",
+        "https://zenodo.org/records/8318823/files/gkad685%20(1).pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_nar_gkad685.pdf"
+    },
+    "10.1093/nar/gkad407": {
+      "reason": "pdf_download_failed",
+      "title": "MicrobiomeAnalyst 2.0: comprehensive statistical, functional and integrative analysis of microbiome data.",
+      "year": 2023,
+      "venue": "Nucleic Acids Research",
+      "pmcid": "PMC10320150",
+      "tried_urls": [
+        "https://academic.oup.com/nar/advance-article-pdf/doi/10.1093/nar/gkad407/50279482/gkad407.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10320150/pdf/gkad407.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_nar_gkad407.pdf"
+    },
+    "10.1093/nar/gkac1080": {
+      "reason": "pdf_download_failed",
+      "title": "MGnify: the microbiome sequence data analysis resource in 2023.",
+      "year": 2023,
+      "venue": "Nucleic Acids Research",
+      "pmcid": "PMC9825492",
+      "tried_urls": [
+        "https://academic.oup.com/nar/article-pdf/51/D1/D753/48441116/gkac1080.pdf",
+        "https://durham-repository.worktribe.com/file/1980428/1/Published%20Journal%20Article"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1093_nar_gkac1080.pdf"
+    },
+    "10.1038/s41587-022-01649-9": "epmc:('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "10.1038/s41587-025-02731-8": {
+      "reason": "pdf_download_failed",
+      "title": "Modifications of microbiome-derived cell-free RNA in plasma discriminates colorectal cancer samples.",
+      "year": 2026,
+      "venue": "Nature Biotechnology",
+      "pmcid": "PMC13621429",
+      "tried_urls": [
+        "https://www.nature.com/articles/s41587-025-02731-8.pdf"
+      ],
+      "suggested_save_as": ".pdfs/seeds/seed-10_1038_s41587_025_02731_8.pdf"
+    }
+  }
+}

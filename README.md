@@ -11,10 +11,11 @@
 | 阶段 | 状态 |
 |------|------|
 | 仓库骨架 / 文档 / 静态画廊 | ✅ |
-| Europe PMC OA 候选池脚本 | ✅ `scripts/build_pool.py` |
-| PDF 下载 + Figure 1 裁剪 | ✅ `scripts/extract_figures.py` |
+| Europe PMC OA 候选池脚本 | ✅ `scripts/build_pool.py`（~1000 候选） |
+| 种子 DOI + 批量裁 Figure 1 | ✅ 本波画廊 **73** 张；失败清单见 [`data/MANUAL_DOWNLOADS.md`](data/MANUAL_DOWNLOADS.md) |
+| PDF 下载 + Figure 1 裁剪 | ✅ `scripts/extract_figures.py` / `batch_crop_seeds.py` |
 | 装配画廊 JSON | ✅ `scripts/assemble_gallery.py` |
-| 人工复核联系表 | ⏳ 待种子论文与过图 |
+| 人工复核联系表 | ⏳ 待过图 |
 | FigureForge 检索增强出图 | ⏳ 第二期 |
 
 ## 期刊范围（Phase 1）

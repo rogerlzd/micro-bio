@@ -1,0 +1,16 @@
+{
+  "done": {},
+  "skipped": {
+    "10.1038/s41579-024-01141-y": "non_oa",
+    "10.1038/nrmicro3496": "non_oa",
+    "10.1038/s41596-022-00747-x": "non_oa",
+    "10.1038/nmicrobiol.2016.255": "non_oa",
+    "10.1038/nmicrobiol.2016.102": "non_oa"
+  },
+  "failed": {
+    "10.1038/s41467-021-24133-5": "pdf_download_failed",
+    "10.1002/anie.202206106": "pdf_download_failed",
+    "10.1038/s41467-021-23821-6": "pdf_download_failed",
+    "10.1128/msystems.00846-21": "pdf_download_failed"
+  }
+}
