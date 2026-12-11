@@ -6,7 +6,12 @@
 
 环境直链失败的 DOI 见 [`data/MANUAL_DOWNLOADS.md`](../data/MANUAL_DOWNLOADS.md)（约 57 篇）。
 
-请本机浏览器下载后保存到对应 `.pdfs/seeds/…` 路径，然后告诉我「PDF 已放好」——我会接着裁 Figure 1。
+请本机浏览器下载后保存到：
+
+`/Users/rogerlzd/code/micro-bio/manual-pdfs/seeds/`
+
+（或隐藏目录 `.pdfs/seeds/`；**不是** `.pdfs/priority/`。）  
+Finder：`Cmd+Shift+G`。放好后告诉我「PDF 已放好」——我会接着裁 Figure 1。
 
 ## 1. 种子论文（仍重要）
 

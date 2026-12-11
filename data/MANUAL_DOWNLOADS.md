@@ -3,7 +3,15 @@
 这些 DOI 是 OA / 候选，但当前环境直链下载失败（403 / HTML 墙）。
 请下载后保存到对应路径，然后告诉我“PDF 已放好”。
 
-- 本波成功裁图：73（含 2 张 priority）
+**不要找 `.pdfs/priority/`。** 本清单全部进 **seeds**：
+
+```text
+/Users/rogerlzd/code/micro-bio/manual-pdfs/seeds
+```
+
+（等同于隐藏目录 `/Users/rogerlzd/code/micro-bio/.pdfs/seeds`；Finder 用 `Cmd+Shift+G`。）
+
+- 本波成功裁图：73（含 2 张 priority，已裁完）
 - 跳过（多为非 OA）：5
 - 待你下载：57
 
